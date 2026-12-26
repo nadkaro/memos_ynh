@@ -42,9 +42,9 @@ ram.runtime = "50M"
     [resources.sources]
 
         [resources.sources.main]
-        amd64.url = "https://github.com/usememos/memos/releases/download/v0.31.0/memos_v0.31.0_linux_amd64.tar.gz"
+        amd64.url = "https://github.com/usememos/memos/releases/download/v0.31.0/memos_0.31.0_linux_amd64.tar.gz"
         amd64.sha256 = "b7a5a87b2829285038c2cb4bc9722365287f3b8a36efd0e0fb8f28aa293796f7"
-        arm64.url = "https://github.com/usememos/memos/releases/download/v0.31.0/memos_v0.31.0_linux_arm64.tar.gz"
+        arm64.url = "https://github.com/usememos/memos/releases/download/v0.31.0/memos_0.31.0_linux_arm64.tar.gz"
         arm64.sha256 = "c085ef19335f661cc2e2832805ef96e5d26e4e82d77341e411b439c3629f12d"
 
         in_subdir = false
